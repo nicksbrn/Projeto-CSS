@@ -1,0 +1,68 @@
+h1 {
+    color: purple;
+background-color: rgb(250, 235, 215);
+border: 4px solid black;
+text-align: center;
+padding: 10px;
+margin: 20px;
+font-size: 48px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+border-radius: 14px;
+}
+
+h2 {color: purple;
+    border-right: 1px dashed black;
+    border-bottom: 1px dashed black ;
+    border-bottom-right-radius: 5px;
+background-color: antiquewhite;
+border:dotted black 4px;
+text-align: center; 
+margin: 20px;
+padding:  22px;
+border-radius: 16px;
+font-size: 48px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+h3 { 
+    background-color: antiquewhite;
+    color: purple;
+border-right-style: dashed;
+border-right-color: black;
+border-right-width: 0px;
+padding: 20px 30px 40px 10px;
+text-align: center;
+margin: 20px 10px 30px;
+outline: 1px solid black;
+font-size: 48px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+}
+/* Pseudo-classe*/
+h1:hover {
+background-color: yellow; 
+text-decoration: underline;
+cursor: crosshair;
+}
+
+a:active {color: green;}
+a:visited {color: green;}
+a:link {color: green;}
+input:focus {color: green;}
+p::first-letter{
+font-size: 42px;
+color: red;
+
+}
+
+h2::before { content: "-";
+ color: plum;
+ background-color: plum;
+
+}
+h2::after {content: "-";
+color: plum;
+background-color: plum;}
+}
